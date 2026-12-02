@@ -29,6 +29,10 @@
 | Skill | What it does |
 |---|---|
 | [**team-delegation**](team-delegation/SKILL.md) | Split a goal into independent tasks, hand them to other agents, avoid conflicts, report back. |
+| [**handoff**](handoff/SKILL.md) | Write a handoff note before the context runs out, so the next agent continues in two minutes. |
+| [**agent-review**](agent-review/SKILL.md) | A second agent (ideally another CLI) reviews the work: diff, checks, findings ranked by severity. |
+| [**verify-before-done**](verify-before-done/SKILL.md) | No "done" without evidence: run the checks, report what was verified and what was not. |
+| [**autonomous-night**](autonomous-night/SKILL.md) | Rules for unattended runs: own branch, nothing irreversible, skipped approvals listed, morning report. |
 
 ### 🎨 Frontend
 
